@@ -3,4 +3,4 @@
 
 [help.github.comにある説明](https://help.github.com/en/articles/enabling-required-reviews-for-pull-requests)が古い...
 
-dj-yusakuではmasterへの直pushの制限、masterへのPRは2人reviewが必須とした
+dj-yusakuではmasterへのPRは1人のreviewが必須とした
