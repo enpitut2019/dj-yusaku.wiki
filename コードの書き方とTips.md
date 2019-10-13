@@ -34,3 +34,25 @@ feature/some-good-feature
 
 短く簡潔な日本語で書きましょう。他の人に作業内容がわかるようにしましょう。  
 コミットメッセージが長文になるような場合には、作業配分が誤っているかもしれません。
+
+## Swift
+
+delegateやprotocolの実装はextensionで書きましょう。
+
+```Swift
+class ViewController: UIViewController {
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        /* ... */
+    }
+}
+
+// MARK: - UITableViewDelegate
+
+extension ViewController: UITableViewDelegate {
+    /* TODO: 未実装 */
+}
+```
+
+コメントに `MARK: `/`TODO: `/`FIXME: `　などを記述すると、Xcodeがハイライトしてくれるので、delegateの実装箇所や未実装部分などのメモに使いましょう。  
+<img width="285" alt="スクリーンショット 2019-10-13 10 38 36" src="https://user-images.githubusercontent.com/3463901/66709754-9e232180-eda5-11e9-88ad-e4b27b37c009.png">
