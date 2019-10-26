@@ -16,6 +16,10 @@ session.send(なんとか)ってすると送れる
 
 だいたい実装必須
 
+**[重要]** sessionメソッドの中でUIの更新を行うにはメインスレッドに処理を移す必要がある。
+
+`DispatchQueue.main.async`などを使う
+
 ### MCAdvertiserAssistant
 advertiserAssistant.start()すると俺を招待(invite)してくれ〜って電波を出す
 
@@ -42,6 +46,7 @@ DoneされたらどうするかCancelされたらどうするか (必須)
 
 ### MCNearbyServiceAdvertiser
 .startAdvertisingPeer()すると見つけてくれする
+
 UIは自分で作る
 
 #### MCNearbyServiceAdvertiserDelegate
