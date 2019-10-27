@@ -98,6 +98,14 @@ MCSessionの説明より
   * Objective-Cだがわかりやすい
 
 * https://github.com/tsuu32/MC_Sample
-  * tsuu32が作ったMulitiPeerConnectivityサンプル
-  * 接続部分のみ
-  * https://www.hackingwithswift.com/read/25/3/going-peer-to-peer-mcsession-mcbrowserviewcontroller を参考にした
+  * tsuu32が作ったMCAdvertiserAssistantとMCBrowserViewControllerを使ったサンプル
+  * advetiseしてるデバイスをbrowserで見つけられるが、browserのUIでデバイスを選択しても、相手デバイスでaccept/declineが表示されない
+  * よって繋がらない...
+
+* https://qiita.com/tomoyuki_HAYAKAWA/items/9c6fe8929633ba1476eb
+  * MCAdvertiserAssistantとMCBrowserViewControllerを使ったサンプル
+  * githubのサンプルをビルドしたら繋がった
+
+* https://www.ioscreator.com/tutorials/multipeer-connectivity-ios-tutorial
+  * MCAdvertiserAssistantとMCBrowserViewControllerを使ったサンプル
+  * githubのサンプルをビルドしたら繋がった
