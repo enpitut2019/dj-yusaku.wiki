@@ -99,7 +99,7 @@ MCSessionの説明より
 
 * https://github.com/tsuu32/MC_Sample
   * tsuu32が作ったMCAdvertiserAssistantとMCBrowserViewControllerを使ったサンプル
-  * advetiseしてるデバイスをbrowserで見つけられるが、browserのUIでデバイスを選択しても、相手デバイスでaccept/declineが表示されない
+  * advetiseしてるデバイスをbrowserで見つけられるが、browserのUIでデバイスを選択しても、相手デバイスでaccept/declineのalertが表示されない
   * よって繋がらない...
 
 * https://qiita.com/tomoyuki_HAYAKAWA/items/9c6fe8929633ba1476eb
