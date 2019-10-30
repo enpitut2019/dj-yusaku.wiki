@@ -109,3 +109,6 @@ MCSessionの説明より
 * https://www.ioscreator.com/tutorials/multipeer-connectivity-ios-tutorial
   * MCAdvertiserAssistantとMCBrowserViewControllerを使ったサンプル
   * githubのサンプルをビルドしたら繋がった
+
+* https://stackoverflow.com/questions/58563621/multipeer-connectivity-not-working-after-xcode-11-update
+  * Xcode 11以降だと`MCAdvertiserAssistant`が壊れて使えないとのこと。
