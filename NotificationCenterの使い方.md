@@ -27,7 +27,7 @@ NotificationCenter.default.post(name: .notifyName, object: nil, userInfo: ["titl
 
 ### 通知を受け取る側
 
-* 通知を受け取りたいVCではviewDidLoad()内でNotificationCenter.default.addObserver()を呼ぶことで通知を受け取れるようになります。selectorの引数に関数を指定すれば通知を受け取った際にその関数を実行します。ただしselectorに指定する関数はObjective-Cの関数でなければいけないため下記のようにしてください。
+* 通知を受け取りたいViewControllerではviewDidLoad()内でNotificationCenter.default.addObserver()を呼ぶことで通知を受け取れるようになります。ViewController以外で通知を受け取りたい場合は、最初に呼ぶ関数を決めておいて(initialize()など)その中に記述してください。selectorの引数に関数を指定すれば通知を受け取った際にその関数を実行します。ただしselectorに指定する関数はObjective-Cの関数でなければいけないため下記のようにしてください。
 
 ```
 
