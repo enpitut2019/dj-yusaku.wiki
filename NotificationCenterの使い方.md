@@ -34,7 +34,7 @@ NotificationCenter.default.post(name: .notifyName, object: nil, userInfo: ["titl
 override func viewDidLoad() {
     super.viewDidLoad()
     /// NotificationCenterを登録
-    NotificationCenter.default.addObserver(self, selector: #selector(doSomething(notification:)), name: .notifyName, object: nil)
+    NotificationCenter.default.addObserver(self, selector: #selector(doSomething), name: .notifyName, object: nil)
 }
 
 @objc func doSomething (notification: NSNotification) {
