@@ -101,6 +101,7 @@ MCSessionの説明より
   * tsuu32が作ったMCAdvertiserAssistantとMCBrowserViewControllerを使ったサンプル
   * advetiseしてるデバイスをbrowserで見つけられるが、browserのUIでデバイスを選択しても、相手デバイスでaccept/declineのalertが表示されない
   * よって繋がらない...
+  * **[追記]** 原因がわかったので繋がるよう修正した
 
 * https://qiita.com/tomoyuki_HAYAKAWA/items/9c6fe8929633ba1476eb
   * MCAdvertiserAssistantとMCBrowserViewControllerを使ったサンプル
